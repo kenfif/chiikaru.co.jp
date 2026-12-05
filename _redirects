@@ -6,4 +6,9 @@
 /lp/product       /lp/product/      301
 /lp/engineer      /lp/engineer/     301
 /lp/product-check  /lp/product-check/  301
+
 /lp/kaizen        /lp/kaizen/       301
+
+# サービスページ
+/service/axdx         /service/axdx/         301
+/service/ai-naiseika  /service/ai-naiseika/  301

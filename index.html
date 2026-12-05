@@ -11,12 +11,18 @@
 </script>
 <!-- End Google Tag Manager -->
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>小さく進めて大きく変える 合同会社 | Chiisaku Susumete Ookiku Kaeru, LLC.</title>
-<meta name="description" content="少数精鋭チームによる、戦略・開発・グロース支援。スタートアップの受託開発、中堅・老舗企業のDX推進、プロダクト運営支援まで、貴社の状況に合わせた組み方でお力になります。">
+<title>ムダな作業を減らし、粗利が残る会社へ。| 小さく進めて大きく変える 合同会社</title>
+<meta name="description" content="ムダな作業を減らし、粗利が残る会社へ。作業はAIやシステムに、人は大事な仕事に集中できるように伴走します。社内でAIを回せるようになる「AI内製化伴走」と、FDEとITコンサルタントが現場に入る「AX/DX支援」で、中小企業の業務効率化を支援します。">
+<link rel="canonical" href="https://chiikaru.co.jp/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ムダな作業を減らし、粗利が残る会社へ。｜小さく進めて大きく変える合同会社">
+<meta property="og:description" content="社内で作れるようになる「AI内製化伴走」と、エンジニアがチームに入る「AX/DX支援」。">
+<meta property="og:url" content="https://chiikaru.co.jp/">
+<script>document.documentElement.classList.add('js');</script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+JP:wght@300;400;500;600;700&family=IBM+Plex+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans+JP:wght@400;500;600;700&family=IBM+Plex+Sans:wght@300;400&display=swap" rel="stylesheet">
 
 <style>
   :root {
@@ -26,7 +32,7 @@
     --ink: #0E0E0C;
     --ink-2: #2A2A28;
     --ink-3: #5C5C58;
-    --ink-4: #8E8E88;
+    --ink-4: #6E6E68;
     --rule: #DCD9D0;
     --accent: #1F4E3D;
     --accent-deep: #133A2C;
@@ -110,7 +116,7 @@
 
   /* ============ HERO ============ */
   .hero {
-    padding: 160px 0 150px;
+    padding: 112px 0 112px;
     border-bottom: 1px solid var(--rule);
   }
   .hero-eyebrow {
@@ -129,7 +135,7 @@
   }
   .hero-title {
     font-weight: 600;
-    font-size: clamp(38px, 6vw, 80px);
+    font-size: clamp(38px, 5.4vw, 76px);
     line-height: 1.25;
     letter-spacing: -0.015em;
     margin-bottom: 36px;
@@ -153,8 +159,9 @@
   .hero-lead {
     font-size: 17px;
     line-height: 2;
-    max-width: 820px;
+    max-width: 640px;
     color: var(--ink-2);
+    margin-bottom: 14px;
   }
   .hero-lead strong {
     font-weight: 600;
@@ -170,7 +177,7 @@
   }
   @media (max-width: 720px) {
     section { padding: 72px 0; }
-    .hero { padding: 80px 0 90px; }
+    .hero { padding: 56px 0 64px; }
   }
 
   .section-header {
@@ -211,136 +218,6 @@
   @media (max-width: 880px) {
     .section-header { grid-template-columns: 1fr; gap: 20px; }
   }
-
-  /* ============ SERVICES (LP CARDS) ============ */
-  .services-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 0;
-    border-top: 1px solid var(--rule);
-    border-left: 1px solid var(--rule);
-  }
-  .service-card {
-    background: var(--bg-card);
-    border-right: 1px solid var(--rule);
-    border-bottom: 1px solid var(--rule);
-    padding: 48px 40px 44px;
-    text-decoration: none;
-    color: var(--ink);
-    transition: all 0.3s;
-    display: flex;
-    flex-direction: column;
-    position: relative;
-    min-height: 360px;
-  }
-  .service-card::after {
-    content: "";
-    position: absolute;
-    bottom: 0; left: 0;
-    width: 0; height: 3px;
-    background: var(--accent);
-    transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-  }
-  .service-card:hover {
-    background: var(--bg-soft);
-  }
-  .service-card:hover::after { width: 100%; }
-  .service-num {
-    font-family: "IBM Plex Mono", monospace;
-    font-size: 11px;
-    color: var(--accent);
-    letter-spacing: 0.2em;
-    margin-bottom: 28px;
-    font-weight: 500;
-  }
-  .service-target {
-    font-family: "IBM Plex Mono", monospace;
-    font-size: 10px;
-    color: var(--ink-4);
-    letter-spacing: 0.18em;
-    text-transform: uppercase;
-    margin-bottom: 12px;
-    font-weight: 500;
-  }
-  .service-title {
-    font-size: 22px;
-    font-weight: 600;
-    line-height: 1.55;
-    letter-spacing: -0.005em;
-    margin-bottom: 16px;
-  }
-  .service-desc {
-    font-size: 14px;
-    color: var(--ink-3);
-    line-height: 1.95;
-    margin-bottom: 32px;
-    flex: 1;
-  }
-  .service-link {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    font-size: 14px;
-    font-weight: 500;
-    color: var(--ink);
-    letter-spacing: 0.02em;
-    margin-top: auto;
-    padding-top: 24px;
-    border-top: 1px solid var(--rule);
-  }
-  .service-link .arrow {
-    transition: transform 0.25s;
-    display: inline-block;
-  }
-  .service-card:hover .service-link {
-    color: var(--accent);
-  }
-  .service-card:hover .arrow { transform: translateX(4px); }
-  @media (max-width: 880px) {
-    .services-grid { grid-template-columns: 1fr; }
-  }
-
-  /* ============ WHAT WE DO ============ */
-  .whatwedo { background: var(--bg-soft); }
-  .whatwedo-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 0;
-    border-top: 1px solid var(--rule);
-    border-left: 1px solid var(--rule);
-  }
-  .whatwedo-card {
-    background: var(--bg-card);
-    border-right: 1px solid var(--rule);
-    border-bottom: 1px solid var(--rule);
-    padding: 44px 40px;
-  }
-  .whatwedo-icon {
-    font-family: "IBM Plex Mono", monospace;
-    font-size: 11px;
-    color: var(--accent);
-    letter-spacing: 0.2em;
-    margin-bottom: 22px;
-    font-weight: 500;
-  }
-  .whatwedo-title {
-    font-size: 19px;
-    font-weight: 600;
-    line-height: 1.55;
-    margin-bottom: 14px;
-    letter-spacing: -0.005em;
-  }
-  .whatwedo-desc {
-    font-size: 14px;
-    color: var(--ink-3);
-    line-height: 1.9;
-  }
-  @media (max-width: 720px) {
-    .whatwedo-grid { grid-template-columns: 1fr; }
-  }
-
-
-
 
   /* ============ HERO 背景（方眼＋右肩上がりの階段＋流れる光） ============ */
   .hero { position: relative; overflow: hidden; }
@@ -383,7 +260,6 @@
       -webkit-mask-image: linear-gradient(180deg, transparent 35%, #000 85%);
               mask-image: linear-gradient(180deg, transparent 35%, #000 85%);
     }
-    .hero { padding-bottom: 240px; }
     .hero-bg svg { position: absolute; right: -8%; bottom: 0; width: 230%; height: auto; }
     .hero-bg, .hero::after {
       -webkit-mask-image: linear-gradient(180deg, transparent 55%, #000 85%);
@@ -394,101 +270,6 @@
     .hb-line { stroke-dashoffset: 0; animation: none; }
     .hb-node { opacity: 0.8; animation: none; }
     .hb-pulse, .hb-ring { display: none; }
-  }
-
-  .strengths .services-grid.two .service-card { min-height: 0; }
-  .plans { background: var(--bg-soft); }
-
-  /* ============ PLANS ============ */
-  .plans-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    border-top: 1px solid var(--rule);
-    border-left: 1px solid var(--rule);
-  }
-  .plan-card {
-    background: var(--bg-card);
-    border-right: 1px solid var(--rule);
-    border-bottom: 1px solid var(--rule);
-    padding: 44px 36px 40px;
-    display: flex;
-    flex-direction: column;
-    position: relative;
-  }
-  .plan-card.featured { outline: 2px solid var(--accent); outline-offset: -2px; z-index: 1; }
-  .plan-badge {
-    position: absolute; top: 0; right: 0;
-    background: var(--accent); color: #fff;
-    font-size: 11px; font-weight: 600; letter-spacing: 0.08em;
-    padding: 4px 12px;
-  }
-  .plan-num {
-    font-family: "IBM Plex Mono", monospace;
-    font-size: 11px; color: var(--accent);
-    letter-spacing: 0.2em; margin-bottom: 18px; font-weight: 500;
-  }
-  .plan-name { font-size: 20px; font-weight: 600; line-height: 1.5; margin-bottom: 8px; }
-  .plan-for { font-size: 13.5px; color: var(--ink-3); line-height: 1.8; min-height: 3.6em; }
-  .plan-price {
-    margin: 24px 0; padding: 20px 0;
-    border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule);
-    line-height: 1.2;
-  }
-  .plan-price .yen { font-size: 38px; font-weight: 700; letter-spacing: -0.02em; }
-  .plan-card.featured .plan-price .yen { color: var(--accent); }
-  .plan-price .unit { font-size: 14px; font-weight: 500; margin-left: 4px; color: var(--ink-3); }
-  .plan-list { list-style: none; font-size: 14px; display: grid; gap: 8px; flex-grow: 1; align-content: start; }
-  .plan-list li { padding-left: 1.4em; position: relative; }
-  .plan-list li::before { content: "—"; position: absolute; left: 0; color: var(--accent); }
-  .plan-foot { margin-top: 24px; font-size: 12.5px; color: var(--ink-3); background: var(--bg-soft); padding: 12px 14px; line-height: 1.7; }
-  .plan-notes { margin-top: 24px; list-style: none; font-size: 13px; color: var(--ink-3); display: grid; gap: 4px; }
-  @media (max-width: 880px) {
-    .plans-grid { grid-template-columns: 1fr; }
-    .plan-for { min-height: 0; }
-  }
-
-  .examples { margin-top: 96px; }
-  .examples-head {
-    display: flex; align-items: baseline; gap: 16px; flex-wrap: wrap;
-    margin-bottom: 28px;
-  }
-  .examples-head .label {
-    font-family: "IBM Plex Mono", monospace; font-size: 11px;
-    color: var(--accent); letter-spacing: 0.2em; text-transform: uppercase; font-weight: 500;
-  }
-  .examples-head h3 { font-size: clamp(20px, 2.4vw, 26px); font-weight: 600; letter-spacing: -0.005em; }
-  .services-grid.two { grid-template-columns: repeat(2, 1fr); }
-  .services-grid.two .service-card { min-height: 0; }
-  @media (max-width: 880px) {
-    .services-grid.two { grid-template-columns: 1fr; }
-  }
-
-  /* ============ CASES ============ */
-  .cases-list { display: grid; gap: 20px; }
-  .case-card {
-    background: var(--bg-card);
-    border: 1px solid var(--rule);
-    display: grid;
-    grid-template-columns: 260px 1fr;
-  }
-  .case-result {
-    background: var(--accent); color: #fff;
-    padding: 32px 28px;
-    display: flex; flex-direction: column; justify-content: center;
-  }
-  .case-result .num { font-size: 30px; font-weight: 700; line-height: 1.3; }
-  .case-result .num small { font-size: 15px; }
-  .case-result .sub { font-size: 13px; opacity: 0.85; margin-top: 6px; line-height: 1.6; }
-  .case-body { padding: 32px 36px; }
-  .case-tag { font-size: 12px; color: var(--accent); font-weight: 600; margin-bottom: 4px; }
-  .case-body h3 { font-size: 18px; font-weight: 600; line-height: 1.55; margin-bottom: 14px; }
-  .case-rows { display: grid; gap: 8px; }
-  .case-row { display: grid; grid-template-columns: 3.5em 1fr; gap: 12px; font-size: 14px; }
-  .case-row .k { color: var(--ink-4); font-size: 13px; }
-  .case-note { margin-top: 12px; font-size: 12px; color: var(--ink-4); }
-  @media (max-width: 720px) {
-    .case-card { grid-template-columns: 1fr; }
-    .case-body { padding: 24px 22px; }
   }
 
   /* ============ COMPANY ============ */
@@ -527,10 +308,8 @@
     align-items: baseline;
   }
   .company-row dt {
-    font-family: "IBM Plex Mono", monospace;
-    font-size: 11px;
-    letter-spacing: 0.18em;
-    text-transform: uppercase;
+    font-size: 13px;
+    letter-spacing: 0.06em;
     color: var(--accent-line);
     font-weight: 500;
   }
@@ -591,8 +370,137 @@
     .footer-meta { text-align: left; }
   }
 
+
+  /* ============ TOPBAR（追加） ============ */
+  a.brand { text-decoration: none; color: inherit; }
+  .topnav { display: flex; gap: 28px; margin-left: auto; }
+  .topnav a { font-size: 13.5px; color: var(--ink-2); text-decoration: none; font-weight: 500; }
+  .topnav a:hover { color: var(--accent); }
+  @media (max-width: 880px) { .topnav { display: none; } }
+  @media (max-width: 560px) {
+    .brand-name .en { display: none; }
+    .brand-name { font-size: 12.5px; }
+    .topbar-inner { padding-top: 12px; padding-bottom: 12px; gap: 12px; }
+  }
+  .nw { display: inline-block; }
+
+  /* ============ HERO（2カラム） ============ */
+  .hero-grid { display: block; }
+  .hero-main { max-width: 1120px; }
+  .hero-main .hero-lead { max-width: 760px; }
+  .hero-callout { font-size: 16px; font-weight: 600; color: var(--accent); margin-bottom: 20px; }
+  .hero-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; margin-top: 32px; }
+  .btn-primary {
+    display: inline-flex; align-items: center; gap: 10px;
+    background: var(--accent); color: #fff; text-decoration: none;
+    padding: 18px 32px; font-size: 16px; font-weight: 600;
+    transition: background 0.2s;
+  }
+  .btn-primary:hover { background: var(--accent-deep); }
+  .btn-primary .arrow, .svc-link .arrow, .case-link .arrow { transition: transform 0.2s; display: inline-block; }
+  .btn-primary:hover .arrow { transform: translateX(3px); }
+  .btn-secondary {
+    display: inline-flex; align-items: center; gap: 10px;
+    background: transparent; color: var(--accent); text-decoration: none;
+    border: 1.5px solid var(--accent);
+    padding: 16.5px 30px; font-size: 16px; font-weight: 600;
+    transition: background 0.2s;
+  }
+  .btn-secondary:hover { background: var(--accent-soft); }
+  .btn-secondary .arrow { transition: transform 0.2s; display: inline-block; }
+  .btn-secondary:hover .arrow { transform: translateX(3px); }
+  @media (max-width: 960px) {
+    .hero-grid { grid-template-columns: 1fr; gap: 36px; }
+  }
+  @media (max-width: 560px) {
+    .hero-cta .btn-primary, .hero-cta .btn-secondary { width: 100%; justify-content: center; }
+  }
+
+  .section-sub { display: block; font-size: 15px; font-weight: 400; color: var(--ink-3); margin-top: 12px; line-height: 1.8; letter-spacing: 0; }
+
+  /* ============ CASES（2つを並べる） ============ */
+  .cases-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+  .case-mini { background: var(--bg-card); border: 1px solid var(--rule); display: flex; flex-direction: column; }
+  .case-result { background: var(--accent); color: #fff; padding: 26px 30px; }
+  .case-result .num { font-size: 28px; font-weight: 700; line-height: 1.35; }
+  .case-result .sub { font-size: 13.5px; opacity: 0.9; margin-top: 4px; line-height: 1.6; }
+  .case-body { padding: 26px 30px 28px; display: flex; flex-direction: column; flex: 1; }
+  .case-tag { font-size: 12.5px; color: var(--accent); font-weight: 600; margin-bottom: 6px; }
+  .case-body h3 { font-size: 18px; font-weight: 600; line-height: 1.55; margin-bottom: 12px; }
+  .case-body p { font-size: 14.5px; color: var(--ink-2); line-height: 1.9; margin-bottom: 18px; }
+  .case-link { margin-top: auto; font-size: 13.5px; font-weight: 600; color: var(--accent); text-decoration: none; padding-top: 14px; border-top: 1px solid var(--rule); }
+  .case-link:hover .arrow { transform: translateX(4px); }
+  @media (max-width: 880px) { .cases-grid { grid-template-columns: 1fr; } }
+
+  /* ============ SERVICES ============ */
+  .services { background: var(--bg-soft); }
+  .svc-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+  .svc-card { background: var(--bg-card); border: 1px solid var(--rule); border-top: 4px solid var(--accent); padding: 36px 36px 30px; display: flex; flex-direction: column; }
+  .svc-name { font-size: clamp(24px, 2.6vw, 30px); font-weight: 700; line-height: 1.35; margin-bottom: 14px; }
+  .svc-catch { font-size: 15px; color: var(--ink-2); line-height: 1.95; margin-bottom: 22px; }
+  .svc-rows { border-top: 1px solid var(--rule); margin-bottom: 24px; flex: 1; }
+  .svc-rows > div { display: grid; grid-template-columns: 7.5em 1fr; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  .svc-rows dt { font-size: 13px; font-weight: 600; color: var(--accent); }
+  .svc-rows dd { font-size: 14.5px; color: var(--ink-2); line-height: 1.8; }
+  .svc-rows dd b { font-size: 17px; color: var(--ink); }
+  .svc-rows dd small { font-size: 12.5px; color: var(--ink-3); }
+  .svc-link {
+    display: flex; justify-content: center; align-items: center; gap: 10px;
+    background: var(--ink); color: #fff; text-decoration: none;
+    padding: 15px 20px; font-size: 14.5px; font-weight: 600; transition: background 0.2s;
+  }
+  .svc-link:hover { background: var(--accent); }
+  .svc-link:hover .arrow { transform: translateX(4px); }
+  .svc-choose { margin-top: 28px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 32px; border: 1px dashed var(--accent-line); background: var(--bg-card); padding: 20px 26px; }
+  .svc-choose div { font-size: 15px; }
+  .svc-choose .k { color: var(--ink-3); margin-right: 8px; }
+  .svc-choose .v { font-weight: 700; color: var(--accent); }
+  .svc-choose p { font-size: 13.5px; color: var(--ink-3); flex-basis: 100%; }
+  @media (max-width: 880px) {
+    .svc-grid { grid-template-columns: 1fr; }
+    .svc-card { padding: 28px 22px 24px; }
+    .svc-rows > div { grid-template-columns: 1fr; gap: 2px; }
+  }
+
+  /* ============ CEO ============ */
+  .ceo-grid { display: grid; grid-template-columns: 300px 1fr; gap: 64px; align-items: start; }
+  .ceo-photo {
+    display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover;
+    background: #fff; border: 1px solid var(--rule); margin-bottom: 20px;
+  }
+  .ceo-role { font-size: 13px; color: var(--accent); font-weight: 600; }
+  .ceo-name { font-size: 26px; font-weight: 700; line-height: 1.4; }
+  .ceo-en { font-family: "IBM Plex Sans", sans-serif; font-size: 13px; color: var(--ink-3); margin-bottom: 14px; }
+  .ceo-bio { font-size: 14.5px; color: var(--ink-2); line-height: 1.9; }
+  .ceo-message { border-left: 3px solid var(--accent); padding-left: 36px; }
+  .ceo-msg-label { display: inline-block; font-size: 13px; font-weight: 700; color: var(--accent); background: var(--accent-soft); padding: 4px 12px; margin-bottom: 18px; letter-spacing: 0.04em; }
+  .ceo-message > p.ceo-sign { margin-top: 28px; margin-bottom: 0; text-align: right; font-size: 17px; font-weight: 700; color: var(--ink); line-height: 1.6; }
+  .ceo-sign span { display: block; font-size: 12.5px; font-weight: 500; color: var(--ink-3); }
+  .ceo-lead { font-size: clamp(21px, 2.4vw, 28px); font-weight: 700; line-height: 1.6; margin-bottom: 24px; }
+  .ceo-message > p { font-size: 15.5px; color: var(--ink-2); line-height: 2; margin-bottom: 16px; }
+  @media (max-width: 880px) {
+    .ceo-grid { grid-template-columns: 1fr; gap: 32px; }
+    .ceo-photo { max-width: 200px; }
+    .ceo-message { padding-left: 20px; }
+  }
+
+  /* ============ CONTACT ============ */
+  .contact { background: var(--accent-deep); color: #fff; border-bottom: none; }
+  .contact .section-num { color: var(--accent-line); border-top-color: var(--accent-line); }
+  .contact .section-num-label { color: rgba(255,255,255,0.7); }
+  .contact .section-title { color: #fff; }
+  .contact .section-sub { color: rgba(255,255,255,0.8); }
+  .contact .section-header { margin-bottom: 40px; }
+  .contact-box { background: var(--bg-card); color: var(--ink); padding: 32px; }
+  .contact-alt { margin-top: 24px; font-size: 14px; color: rgba(255,255,255,0.85); }
+  .contact-alt a { color: #fff; }
+  @media (max-width: 720px) { .contact-box { padding: 16px 10px; } }
+
+  .company-row dd a { color: var(--accent-line); }
+  .footer-info a { color: var(--ink-2); }
+
   /* ============ SCROLL REVEAL ============ */
-  .reveal {
+  .js .reveal {
     opacity: 0;
     transform: translateY(20px);
     transition: opacity 0.85s cubic-bezier(0.4, 0, 0.2, 1), transform 0.85s cubic-bezier(0.4, 0, 0.2, 1);
@@ -613,15 +521,21 @@
 <!-- ===== TOPBAR ===== -->
 <header class="topbar">
   <div class="container topbar-inner">
-    <div class="brand">
+    <a href="/" class="brand">
       <div class="brand-mark"></div>
       <div class="brand-name">
         小さく進めて大きく変える 合同会社
         <span class="en">Chiisaku Susumete Ookiku Kaeru, LLC.</span>
       </div>
-    </div>
-    <a href="#plans" class="topbar-cta">
-      料金プラン
+    </a>
+    <nav class="topnav" aria-label="ページ内の移動">
+      <a href="#cases">事例</a>
+      <a href="#services">サービス</a>
+      <a href="#ceo">代表</a>
+      <a href="#company">会社概要</a>
+    </nav>
+    <a href="#contact" class="topbar-cta">
+      無料で相談する
       <span class="arrow">→</span>
     </a>
   </div>
@@ -645,243 +559,168 @@
       <circle class="hb-ring" style="--d:1.4s" cx="780" cy="370" r="4"/>
       <circle class="hb-node" cx="980" cy="260" r="4"/>
       <circle class="hb-ring" style="--d:2.1s" cx="980" cy="260" r="4"/>
-      <circle class="hb-node" cx="1140" cy="320" r="4"/>
-      <circle class="hb-ring" style="--d:2.8s" cx="1140" cy="320" r="4"/>
     </svg>
   </div>
-  <div class="container">
-    <div class="hero-eyebrow reveal">Chiisaku Susumete Ookiku Kaeru, LLC.</div>
-    <h1 class="hero-title reveal">
-      <span class="accent">小さく</span>進めて、<br>
-      <span class="accent">大きく</span>変える。
-      <span class="sub-en">Senior-only delivery, AI-augmented, end-to-end.</span>
-    </h1>
-    <p class="hero-lead reveal">
-      <strong>PM・エンジニア・マーケターが一体となった、少数精鋭のIT事業改善チームです。</strong><br>
-      戦略設計から開発・グロース・DX推進まで、必要な分だけ入り込み、事業を前に進めます。
-    </p>
-  </div>
-</section>
-
-<!-- ===== WHAT WE DO ===== -->
-<section class="whatwedo">
-  <div class="container">
-    <div class="section-header">
-      <div class="section-num">01<span class="section-num-label">Business</span></div>
-      <h2 class="section-title">
-        <span class="en">Four areas, one team.</span>
-        事業内容
-      </h2>
-    </div>
-
-    <div class="whatwedo-grid reveal">
-      <div class="whatwedo-card">
-        <div class="whatwedo-icon">/ 01 — Strategy</div>
-        <h3 class="whatwedo-title">戦略・PM・新規事業</h3>
-        <p class="whatwedo-desc">
-          市場調査・要件定義・KPI設計・新規事業の0→1立ち上げまで。プロダクトオーナーの右腕として動きます。
-        </p>
-      </div>
-      <div class="whatwedo-card">
-        <div class="whatwedo-icon">/ 02 — Development</div>
-        <h3 class="whatwedo-title">AI活用型の受託開発</h3>
-        <p class="whatwedo-desc">
-          AIを開発プロセスのほぼ全工程で活用。少数精鋭でも、要件整理・実装・レビュー・テストまで一気通貫で対応します。
-        </p>
-      </div>
-      <div class="whatwedo-card">
-        <div class="whatwedo-icon">/ 03 — Growth</div>
-        <h3 class="whatwedo-title">Webマーケティング・グロースハック・UX改善</h3>
-        <p class="whatwedo-desc">
-          開発と地続きでUX改善・AIO・SEO・グロースハックを設計。「作る」と「伸ばす」を分断させません。
-        </p>
-      </div>
-      <div class="whatwedo-card">
-        <div class="whatwedo-icon">/ 04 — DX</div>
-        <h3 class="whatwedo-title">業務改善・DX推進</h3>
-        <p class="whatwedo-desc">
-          現場の業務フローを丁寧にヒアリングし、アジャイルで小さな改善を積み重ねるアプローチで、業務工数の削減と定着を両立します。
-        </p>
+  <div class="container hero-grid">
+    <div class="hero-main">
+      <p class="hero-callout">業務の効率化に悩む、<span class="nw">中小企業の皆様へ</span></p>
+      <h1 class="hero-title">
+        <span class="nw">ムダな作業を</span><span class="nw">減らし、</span><br>
+        <span class="accent"><span class="nw">粗利が残る</span><span class="nw">会社へ。</span></span>
+      </h1>
+      <p class="hero-lead">
+        作業はAIやシステムに、<strong>人は大事な仕事に集中できるように伴走します。</strong>
+      </p>
+      <div class="hero-cta">
+        <a href="#contact" class="btn-primary">無料で相談する <span class="arrow">→</span></a>
+        <a href="#services" class="btn-secondary">サービスを見る <span class="arrow">→</span></a>
       </div>
     </div>
-  </div>
-</section>
-
-<!-- ===== STRENGTHS ===== -->
-<section id="services" class="strengths">
-  <div class="container">
-    <div class="section-header">
-      <div class="section-num">02<span class="section-num-label">Strengths</span></div>
-      <h2 class="section-title">
-        <span class="en">Where we make the biggest difference.</span>
-        得意領域
-      </h2>
-    </div>
-
-    <div class="services-grid two reveal">
-      <a href="/lp/startup/" class="service-card">
-        <div class="service-num">FIELD / 01</div>
-        <div class="service-target">New Business / PoC / Generative AI</div>
-        <h3 class="service-title">新規事業の構想を、<br>動き出す計画に</h3>
-        <p class="service-desc">
-          何から作るか、どの順番で、いくらで。新規事業の立ち上げや生成AI活用の構想を整理し、要件定義、PoC、開発まで伴走します。まずは30分の無料相談から。
-        </p>
-        <span class="service-link">
-          新規事業の支援内容を見る
-          <span class="arrow">→</span>
-        </span>
-      </a>
-      <a href="/lp/product-check/" class="service-card">
-        <div class="service-num">FIELD / 02</div>
-        <div class="service-target">Existing Products / Services</div>
-        <h3 class="service-title">既存サービスの事業課題を整理して、<br>前に進める</h3>
-        <p class="service-desc">
-          どこに伸び代があり、どこにコストがかかっているのか。現状の棚卸しから課題の優先順位づけ、改善の実行まで伴走します。無料の「プロダクト健康診断レポート」も実施中です。
-        </p>
-        <span class="service-link">
-          既存サービスの支援内容を見る
-          <span class="arrow">→</span>
-        </span>
-      </a>
-    </div>
-  </div>
   </div>
 </section>
 
 <!-- ===== CASES ===== -->
-<section class="cases">
+<section id="cases" class="cases">
   <div class="container">
     <div class="section-header">
-      <div class="section-num">03<span class="section-num-label">Cases</span></div>
-      <h2 class="section-title">
-        <span class="en">Selected work.</span>
-        導入事例
-      </h2>
+      <div class="section-num">01<span class="section-num-label">事例</span></div>
+      <h2 class="section-title">支援事例</h2>
     </div>
 
-    <div class="cases-list reveal">
-      <article class="case-card">
+    <div class="cases-grid reveal">
+      <article class="case-mini">
         <div class="case-result">
-          <div class="num">外注ゼロへ</div>
-          <div class="sub">内製化を実現し、AI駆動開発ができる体制に</div>
+          <div class="num">1か月で1営業日を削減。ROI100%超えを達成</div>
         </div>
         <div class="case-body">
-          <div class="case-tag">SIer様｜AI導入・内製化支援｜1年</div>
-          <h3>顧客からの「AIを入れたい」を、予算内のロードマップに落として推進</h3>
-          <div class="case-rows">
-            <div class="case-row"><span class="k">課題</span><span>クライアントからAI導入を求められたが、限られた予算の中で何から進めるかが決まっていなかった</span></div>
-            <div class="case-row"><span class="k">対応</span><span>PdMとして課題を引き出して要件を定義し、予算に合わせたロードマップを策定。開発チームをディレクションし、先方チームが自ら優先順位をつけられるよう支援</span></div>
-            <div class="case-row"><span class="k">成果</span><span>生産性が向上し、外部に依頼していた開発が不要に。AI駆動開発ができる体制になった</span></div>
-          </div>
+          <div class="case-tag">オンライン薬局様（社員20〜30名）｜約1年</div>
+          <p>専門スタッフが事務作業や集計に追われ、経営に必要な数字も取れていなかった状態から、優先順位をつけて改善。1か月の取り組みで1営業日の削減に成功し、年間ROI100%超えを達成しました。</p>
+          <a class="case-link" href="/service/axdx/">AX/DX支援 <span class="arrow">→</span></a>
         </div>
       </article>
 
-      <article class="case-card">
+      <article class="case-mini">
         <div class="case-result">
-          <div class="num">リード3<small>倍</small></div>
-          <div class="sub">新規ユーザー数も2倍（200%）に</div>
+          <div class="num">開発の内製化で、外注ゼロへ</div>
+          <div class="sub">顧客先ではLLMOで、リード獲得数3倍の成果を創出</div>
         </div>
         <div class="case-body">
-          <div class="case-tag">BtoBメーカー様｜リード獲得支援（SEO・AIO）｜約1年</div>
-          <h3>自前でSEO対策しても効果がない状態から改善を回し続け、1年後にリード3倍を達成</h3>
-          <div class="case-rows">
-            <div class="case-row"><span class="k">課題</span><span>SEO施策を実施していたが、リードがまったく獲得できていなかった</span></div>
-            <div class="case-row"><span class="k">対応</span><span>SEO・AIO、コンテンツの見直し、ヒアリング設計を含むユーザー調査を、2週間ごとの振り返りで回し続けた</span></div>
-            <div class="case-row"><span class="k">成果</span><span>リード獲得数が3倍に増え、新規ユーザー数は2倍（200%）に</span></div>
-          </div>
-        </div>
-      </article>
-
-      <article class="case-card">
-        <div class="case-result">
-          <div class="num">工数半減</div>
-          <div class="sub">1年で作業効率が50%改善</div>
-        </div>
-        <div class="case-body">
-          <div class="case-tag">業務システム（CRM）の改善｜1年</div>
-          <h3>複雑になりすぎた業務システムを、優先順位をつけて立て直し</h3>
-          <div class="case-rows">
-            <div class="case-row"><span class="k">課題</span><span>システムが肥大化して作業が難しくなり、担当者の残業が常態化していた</span></div>
-            <div class="case-row"><span class="k">対応</span><span>業務フローとシステムの課題を洗い出し、優先順位をつけて順に改善</span></div>
-            <div class="case-row"><span class="k">成果</span><span>1年間で作業者の工数を約半減。システム由来の業務ミスも0に</span></div>
-          </div>
-          <p class="case-note">※代表・川島が前職で担当した事例です。</p>
+          <div class="case-tag">SIer様｜1年</div>
+          <h3>AIで開発できる体制を社内につくり、外注していた開発をカット</h3>
+          <p>予算に合わせたロードマップを引き、先方チームが自分たちで優先順位をつけてAIで開発できるよう内製化を支援。外部に頼んでいた開発が不要になりました。あわせて顧客先のサイトでLLMO（AI検索対策）とSEOを担当し、リード獲得数は3倍に。</p>
+          <a class="case-link" href="/service/axdx/">AX/DX支援 <span class="arrow">→</span></a>
         </div>
       </article>
     </div>
   </div>
 </section>
 
-<!-- ===== PLANS ===== -->
-<section id="plans" class="plans">
+<!-- ===== SERVICES ===== -->
+<section id="services" class="services">
   <div class="container">
     <div class="section-header">
-      <div class="section-num">04<span class="section-num-label">Plans</span></div>
+      <div class="section-num">02<span class="section-num-label">サービス</span></div>
       <h2 class="section-title">
-        <span class="en">Three plans, one team.</span>
-        料金プラン
+        業務を減らす、2つの進め方
+        <span class="section-sub">目指すところは同じです。違うのは、誰が作るか。</span>
       </h2>
     </div>
 
-    <div class="plans-grid reveal">
-      <div class="plan-card">
-        <div class="plan-num">PLAN / 01</div>
-        <h3 class="plan-name">PdM代行</h3>
-        <p class="plan-for">開発チームは社内や外注先にいるが、決めて進める人がいない</p>
-        <div class="plan-price"><span class="yen">20万円〜</span><span class="unit">／月</span></div>
-        <ul class="plan-list">
-          <li>構想・課題の整理</li>
-          <li>要件定義と優先順位づけ</li>
-          <li>予算に合わせたロードマップ</li>
-          <li>開発チームのディレクション</li>
-          <li>2週間ごとの振り返り</li>
-        </ul>
-        <p class="plan-foot">PdM1名が稼働します。エンジニアの稼働が必要な場合は別途お見積もりします。</p>
+    <div class="svc-grid reveal">
+      <article class="svc-card">
+        <div class="svc-head">
+          <h3 class="svc-name">AI内製化伴走</h3>
+          <p class="svc-catch">3か月で、自分たちでAIによる業務改善が回る状態へ。Claude Codeがなくても、中小企業のDXはできます。棚卸しとROI試算、改善ロードマップと優先度決定、改善のPDCAサイクルの構築を、Geminiなど身近な道具で身につけます。</p>
+        </div>
+        <dl class="svc-rows">
+          <div><dt>こんな悩みに</dt><dd>Claude Codeを入れたが使えていない。研修は受けたが忙しくて回っていない。経営者が忙しくてAI化に手が回らない</dd></div>
+          <div><dt>内容</dt><dd>オーダーメイド。課題整理とROI計算から入り、対面（1回4〜5時間）、2週間に1回の進捗ミーティング、チャットし放題で、実装まで徹底的に伴走します</dd></div>
+          <div><dt>料金</dt><dd><b>3か月 50万円</b><br>トライアル：先着2社 3か月7万円<br><small>税別。3か月後の延長は月15万円</small></dd></div>
+        </dl>
+        <a href="/service/ai-naiseika/" class="svc-link">AI内製化伴走を詳しく見る <span class="arrow">→</span></a>
+      </article>
+
+      <article class="svc-card">
+        <div class="svc-head">
+          <h3 class="svc-name">AX/DX支援</h3>
+          <p class="svc-catch">エンジニアが御社のチームの一員として入ります。業務の洗い出しからROIの算出までを先に行い、効果の大きい順に、自動化、今あるシステムの改修、データのマーケティング活用へと進めます。</p>
+        </div>
+        <dl class="svc-rows">
+          <div><dt>向いている会社</dt><dd>まずは手軽に始めたい。CRMや社内システムをすでに持っている。データをマーケティングに活かしたい</dd></div>
+          <div><dt>内容</dt><dd>洗い出しとROIで開発の順番を決めてから、定例で調査・開発・リリースのサイクルをくり返し回します</dd></div>
+          <div><dt>料金</dt><dd><b>月20万円</b>（月10時間程度）／月40万円（月25時間程度）／エンタープライズは応相談<br><small>税別・最低契約期間3か月</small></dd></div>
+        </dl>
+        <a href="/service/axdx/" class="svc-link">AX/DX支援を詳しく見る <span class="arrow">→</span></a>
+      </article>
+    </div>
+
+    <div class="svc-choose reveal">
+      <div><span class="k">社内で作れる人を育てたい</span><span class="v">→ AI内製化伴走</span></div>
+      <div><span class="k">時間がない、任せて進めたい</span><span class="v">→ AX/DX支援</span></div>
+      <p>どちらが合うかは、無料相談で一緒に決められます。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CEO ===== -->
+<section id="ceo" class="ceo">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-num">03<span class="section-num-label">代表</span></div>
+      <h2 class="section-title">代表紹介</h2>
+    </div>
+
+    <div class="ceo-grid reveal">
+      <div class="ceo-profile">
+        <img class="ceo-photo" src="/images/ceo-kawashima.jpg" alt="代表 川島 健吾" width="572" height="572" loading="lazy">
+        <div class="ceo-role">代表</div>
+        <div class="ceo-name">川島 健吾</div>
+        <div class="ceo-en">Kengo Kawashima</div>
+        <p class="ceo-bio">2015年、早稲田大学社会科学部を卒業。株式会社シンクロ・フードで、エンジニアとしてキャリアをスタート。その後、GameWithやRettyでPMとして、UX改善や業務効率化のプロジェクトを牽引。CRMの業務効率化プロジェクトでは工数を最大50%削減するなど、BtoB領域で研鑽を積んだのち、フリーランスのITコンサルタントとして独立。2024年12月に当社を設立。</p>
       </div>
-      <div class="plan-card featured">
-        <span class="plan-badge">おすすめ</span>
-        <div class="plan-num">PLAN / 02</div>
-        <h3 class="plan-name">PdM＋開発チームセット</h3>
-        <p class="plan-for">社内に開発チームがない。決めるところから作るところまで任せたい</p>
-        <div class="plan-price"><span class="yen">35万円〜</span><span class="unit">／月</span></div>
-        <ul class="plan-list">
-          <li>PdM代行の内容すべて</li>
-          <li>設計・開発・テスト</li>
-          <li>生成AIを使った開発</li>
-          <li>リリース後の改善</li>
-        </ul>
-        <p class="plan-foot">PdMと開発が同じチームなので、決めたことがそのまま形になります。</p>
-      </div>
-      <div class="plan-card">
-        <div class="plan-num">PLAN / 03</div>
-        <h3 class="plan-name">受託開発</h3>
-        <p class="plan-for">作るものは決まっていて、開発の手が足りない</p>
-        <div class="plan-price"><span class="yen">15万円〜</span><span class="unit">／月</span></div>
-        <ul class="plan-list">
-          <li>機能単位の開発</li>
-          <li>既存システムの改修</li>
-          <li>単独でも、ほかのプランへの追加でも</li>
-        </ul>
+      <div class="ceo-message">
+        <p class="ceo-msg-label">代表メッセージ</p>
+        <p class="ceo-lead">「その業務、本当にいる？」<br>人を増やす前に、一度だけ疑ってみてください。</p>
+        <p>人が足りないとき、人を増やすのは自然な判断です。ただ、人が増えると粗利は減ります。その前に、なくせる業務がないかを一緒に見てみませんか。</p>
+        <p>私たちは、同じ作業を2回やるのが嫌いなエンジニアのチームです。だから、なくせる業務はなくし、残す業務は仕組みにする。そして最後は、私たちがいなくても御社の中で回る形でお渡しします。</p>
+        <p class="ceo-sign"><span>小さく進めて大きく変える 合同会社</span>代表　川島 健吾</p>
       </div>
     </div>
-    <ul class="plan-notes">
-      <li>※表示はすべて税別の月額です。</li>
-      <li>※最低契約期間は3か月です。</li>
-      <li>※支援の範囲や稼働量に応じてお見積もりします。</li>
-    </ul>
+  </div>
+</section>
 
+<!-- ===== CONTACT ===== -->
+<section id="contact" class="contact">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-num">04<span class="section-num-label">ご相談</span></div>
+      <h2 class="section-title">
+        まずは、今の状態を聞かせてください
+        <span class="section-sub">相談だけでも費用はかかりません。下のカレンダーから、ご都合のよい日時をお選びください。</span>
+      </h2>
+    </div>
+    <div class="contact-box">
+      <!-- Begin TimeRex Widget -->
+      <div id="timerex_calendar" data-url="https://timerex.net/s/k.fifty.1110_2dd1/72e79cc3"></div>
+      <script id="timerex_embed" src="https://asset.timerex.net/js/embed.js"></script>
+      <script type="text/javascript">
+        TimerexCalendar();
+      </script>
+      <!-- End TimeRex Widget -->
+    </div>
+    <p class="contact-alt">
+      ご都合の合う日程がない場合は、メールでも結構です。<br>
+      メール：<a href="mailto:info@chiikaru.co.jp">info@chiikaru.co.jp</a>（川島宛）
+    </p>
   </div>
 </section>
 
 <!-- ===== COMPANY ===== -->
-<section class="company">
+<section id="company" class="company">
   <div class="container">
     <div class="section-header">
-      <div class="section-num">05<span class="section-num-label">Company</span></div>
-      <h2 class="section-title">
-        <span class="en">About us.</span>
-        会社概要
-      </h2>
+      <div class="section-num">05<span class="section-num-label">会社概要</span></div>
+      <h2 class="section-title">会社概要</h2>
     </div>
 
     <p class="company-statement reveal">
@@ -905,11 +744,15 @@
       </div>
       <div class="company-row">
         <dt>事業内容</dt>
-        <dd>IT/Webコンサルティング ／ 受託開発 ／ コンテンツマーケティング支援 ／ DX推進支援</dd>
+        <dd>AI内製化伴走 ／ AX・DX支援 ／ システム開発 ／ IT・Webコンサルティング ／ マーケティング支援</dd>
       </div>
       <div class="company-row">
         <dt>所在地</dt>
         <dd>東京都渋谷区幡ヶ谷2-3-4</dd>
+      </div>
+      <div class="company-row">
+        <dt>お問い合わせ</dt>
+        <dd><a href="mailto:info@chiikaru.co.jp">info@chiikaru.co.jp</a></dd>
       </div>
     </dl>
   </div>
@@ -926,7 +769,7 @@
         <div class="footer-brand-en">Chiisaku Susumete Ookiku Kaeru, LLC.</div>
         <div class="footer-info">
           代表：川島 健吾 ／ 設立：2024年12月<br>
-          少数精鋭チームによる、戦略・開発・グロース支援。
+          <a href="/service/ai-naiseika/">AI内製化伴走</a> ／ <a href="/service/axdx/">AX/DX支援</a>
         </div>
       </div>
       <div class="footer-meta">
@@ -948,12 +791,6 @@
   }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
 
   document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-
-  window.addEventListener('load', () => {
-    document.querySelectorAll('.hero .reveal').forEach((el, i) => {
-      setTimeout(() => el.classList.add('in'), i * 110);
-    });
-  });
 </script>
 
 </body>

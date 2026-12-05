@@ -1,0 +1,229 @@
+/* =========================================================
+   サービスページ共通（/service/axdx/・/service/ai-naiseika/）
+   見た目はトップページ（/）と同じ。kaizen LP（/lp/kaizen/）とは別
+   構成：ページ名 → 概要 → お悩み → 強み → 効果 → 流れ → 料金 → 事例 → よくある質問 → 相談 → ほかのサービス
+   ========================================================= */
+:root {
+  --bg: #FAFAF7;
+  --bg-soft: #F1EFE8;
+  --bg-card: #FFFFFF;
+  --ink: #0E0E0C;
+  --ink-2: #2A2A28;
+  --ink-3: #5C5C58;
+  --ink-4: #6E6E68;
+  --rule: #DCD9D0;
+  --accent: #1F4E3D;
+  --accent-deep: #133A2C;
+  --accent-soft: #E5EDE8;
+  --accent-line: #B7C9C0;
+  --max-w: 1200px;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+::selection { background: var(--accent); color: var(--bg); }
+body {
+  font-family: "IBM Plex Sans JP", "IBM Plex Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--bg); color: var(--ink);
+  line-height: 1.85; font-size: 15.5px;
+  -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden; letter-spacing: 0.01em;
+}
+.container { max-width: var(--max-w); margin: 0 auto; padding: 0 40px; }
+@media (max-width: 720px) { .container { padding: 0 22px; } }
+.nw { display: inline-block; }
+.arrow { display: inline-block; transition: transform 0.2s; }
+
+/* ---- TOPBAR ---- */
+.topbar { border-bottom: 1px solid var(--rule); position: sticky; top: 0; z-index: 100; backdrop-filter: saturate(1.4) blur(8px); background: rgba(250, 250, 247, 0.92); }
+.topbar-inner { display: flex; justify-content: space-between; align-items: center; padding-top: 18px; padding-bottom: 18px; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 14px; text-decoration: none; color: inherit; }
+.brand-mark { width: 28px; height: 28px; background: var(--ink); position: relative; flex-shrink: 0; }
+.brand-mark::after { content: ""; position: absolute; inset: 6px; background: var(--accent); }
+.brand-name { font-weight: 600; font-size: 14px; letter-spacing: 0.02em; line-height: 1.3; }
+.brand-name .en { display: block; font-family: "IBM Plex Sans", sans-serif; font-size: 11px; font-weight: 400; color: var(--ink-3); letter-spacing: 0.04em; margin-top: 2px; }
+.topnav { display: flex; gap: 28px; margin-left: auto; }
+.topnav a { font-size: 13.5px; color: var(--ink-2); text-decoration: none; font-weight: 500; }
+.topnav a:hover { color: var(--accent); }
+.topbar-cta { display: inline-flex; align-items: center; gap: 8px; background: var(--ink); color: var(--bg); padding: 10px 18px; text-decoration: none; font-size: 13px; font-weight: 500; white-space: nowrap; transition: background 0.2s; }
+.topbar-cta:hover { background: var(--accent); }
+@media (max-width: 960px) { .topnav { display: none; } }
+@media (max-width: 560px) {
+  .brand-name .en { display: none; }
+  .brand-name { font-size: 12.5px; }
+  .topbar-inner { padding-top: 12px; padding-bottom: 12px; gap: 12px; }
+  .topbar-cta { padding: 8px 14px; font-size: 12px; }
+}
+
+/* ---- 共通 ---- */
+section { padding: 96px 0; border-bottom: 1px solid var(--rule); }
+section.soft { background: var(--bg-soft); }
+@media (max-width: 720px) { section { padding: 64px 0; } }
+.sec-head { text-align: center; margin-bottom: 48px; }
+.sec-label { font-family: "IBM Plex Mono", monospace; font-size: 12px; font-weight: 500; color: var(--accent); letter-spacing: 0.22em; margin-bottom: 10px; }
+.sec-title { font-weight: 700; font-size: clamp(24px, 3vw, 34px); line-height: 1.45; letter-spacing: -0.005em; }
+.sec-sub { margin: 14px auto 0; max-width: 46em; font-size: 15px; color: var(--ink-3); }
+@media (max-width: 720px) { .sec-head { margin-bottom: 32px; } }
+.btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 10px; background: var(--accent); color: #fff; text-decoration: none; padding: 18px 32px; font-size: 16px; font-weight: 600; transition: background 0.2s; }
+.btn-primary:hover { background: var(--accent-deep); }
+.btn-primary:hover .arrow { transform: translateX(3px); }
+
+/* ---- 1. ページ名 ---- */
+.page-head { position: relative; overflow: hidden; padding: 56px 0 52px; }
+.page-head::after {
+  content: ""; position: absolute; inset: 0;
+  background-image: linear-gradient(rgba(31, 78, 61, 0.07) 1px, transparent 1px), linear-gradient(90deg, rgba(31, 78, 61, 0.07) 1px, transparent 1px);
+  background-size: 56px 56px;
+  -webkit-mask-image: linear-gradient(100deg, transparent 35%, #000 80%); mask-image: linear-gradient(100deg, transparent 35%, #000 80%);
+}
+.page-head > .container { position: relative; z-index: 1; }
+.crumb { font-size: 13px; color: var(--ink-3); margin-bottom: 18px; }
+.crumb a { color: var(--ink-3); }
+.page-title { font-size: clamp(32px, 4.4vw, 52px); font-weight: 700; line-height: 1.25; letter-spacing: -0.01em; }
+.page-title .en { display: block; font-family: "IBM Plex Mono", monospace; font-size: 13px; font-weight: 500; color: var(--accent); letter-spacing: 0.22em; margin-bottom: 12px; }
+.page-sub { margin-top: 14px; font-size: 16px; color: var(--ink-3); }
+
+/* ---- 2. 概要 ---- */
+.intro { background: var(--bg-card); }
+.intro-grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: 64px; align-items: center; }
+.intro-catch { font-size: clamp(28px, 3.6vw, 44px); font-weight: 700; line-height: 1.4; letter-spacing: -0.01em; margin-bottom: 28px; }
+.intro-catch .accent { color: var(--accent); }
+.intro-text p { font-size: 16px; line-height: 2; color: var(--ink-2); margin-bottom: 14px; }
+.intro-text strong { font-weight: 600; color: var(--ink); border-bottom: 2px solid var(--accent); }
+.intro-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 26px; }
+.intro-cta-note { font-size: 13.5px; color: var(--ink-3); }
+.intro-side { background: var(--bg); border: 1px solid var(--rule); border-top: 4px solid var(--accent); padding: 26px 28px; }
+.intro-side h3 { font-size: 14px; font-weight: 600; color: var(--ink-3); margin-bottom: 6px; }
+.side-row { display: grid; grid-template-columns: 1fr auto; gap: 12px; align-items: baseline; padding: 12px 0; border-bottom: 1px solid var(--rule); }
+.side-row:last-of-type { border-bottom: none; }
+.side-name { font-weight: 600; font-size: 15px; }
+.side-name small { display: block; font-size: 12.5px; font-weight: 500; color: var(--ink-3); }
+.side-price { font-weight: 700; font-size: 16px; white-space: nowrap; }
+.side-price b { font-size: 28px; letter-spacing: -0.02em; margin: 0 2px; }
+.side-row.main .side-price b { color: var(--accent); }
+.side-note { margin-top: 14px; background: var(--accent-soft); padding: 12px 14px; font-size: 13.5px; font-weight: 600; color: var(--accent-deep); line-height: 1.7; }
+.side-note a { color: var(--accent-deep); }
+@media (max-width: 960px) { .intro-grid { grid-template-columns: 1fr; gap: 36px; } }
+@media (max-width: 560px) { .intro-cta .btn-primary { width: 100%; } .intro-side { padding: 20px; } }
+
+/* ---- 3. お悩み ---- */
+.problem-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.problem { background: var(--bg-card); border: 1px solid var(--rule); display: flex; flex-direction: column; }
+.problem-k { background: var(--ink); color: #fff; text-align: center; font-size: 14px; font-weight: 600; padding: 8px 12px; letter-spacing: 0.06em; }
+.problem-q { padding: 22px 24px; font-size: 16px; font-weight: 600; line-height: 1.7; flex: 1; }
+.problem-a { margin: 0 16px 16px; background: var(--accent-soft); padding: 16px 18px; font-size: 14.5px; line-height: 1.8; color: var(--ink-2); }
+.problem-a span { display: block; font-size: 12.5px; font-weight: 700; color: var(--accent); margin-bottom: 4px; }
+@media (max-width: 880px) { .problem-grid { grid-template-columns: 1fr; } }
+
+/* ---- 4. 強み ---- */
+.strength-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.strength { background: var(--bg-card); border: 1px solid var(--rule); padding: 32px 30px; text-align: center; }
+.strength-num { font-family: "IBM Plex Mono", monospace; font-size: 13px; color: var(--accent); letter-spacing: 0.16em; }
+.strength h3 { font-size: 21px; font-weight: 700; color: var(--accent); margin: 6px 0 14px; line-height: 1.45; }
+.strength p { font-size: 14.5px; color: var(--ink-2); line-height: 1.9; text-align: left; }
+.strength-grid.four { grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 880px) { .strength-grid, .strength-grid.four { grid-template-columns: 1fr; } }
+
+/* ---- 5. 効果 ---- */
+.impact-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.impact { background: var(--bg-card); border: 1px solid var(--rule); }
+.impact h3 { background: var(--accent); color: #fff; text-align: center; font-size: 16px; font-weight: 700; padding: 12px 16px; }
+.impact ul { list-style: none; padding: 20px 24px 22px; display: grid; gap: 10px; }
+.impact li { position: relative; padding-left: 18px; font-size: 14.5px; line-height: 1.75; color: var(--ink-2); }
+.impact li::before { content: ""; position: absolute; left: 0; top: 0.7em; width: 7px; height: 7px; background: var(--accent); }
+@media (max-width: 880px) { .impact-grid { grid-template-columns: 1fr; } }
+
+/* ---- 6. 流れ ---- */
+.flow-rows { list-style: none; display: grid; gap: 14px; max-width: 1000px; margin: 0 auto; }
+.flow-row { display: grid; grid-template-columns: 260px 1fr; background: var(--bg-card); border: 1px solid var(--rule); }
+.flow-step { background: var(--ink); color: #fff; padding: 22px 24px; font-weight: 700; font-size: 16px; line-height: 1.5; display: flex; flex-direction: column; justify-content: center; }
+.flow-step small { display: block; font-family: "IBM Plex Mono", monospace; font-size: 11.5px; font-weight: 500; color: var(--accent-line); letter-spacing: 0.16em; margin-bottom: 4px; }
+.flow-step em { display: block; font-style: normal; font-size: 12.5px; font-weight: 500; color: rgba(255,255,255,0.75); }
+.flow-body { padding: 22px 28px; font-size: 15px; color: var(--ink-2); line-height: 1.9; }
+.flow-body .give { display: block; margin-top: 6px; font-size: 13px; color: var(--ink-3); }
+.flow-body .give b { color: var(--accent); font-weight: 600; }
+.flow-subs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 14px; }
+.flow-sub { background: var(--accent-soft); padding: 14px 16px; }
+.flow-sub b { display: block; font-size: 14.5px; color: var(--accent-deep); margin-bottom: 2px; }
+.flow-sub span { font-size: 13.5px; color: var(--ink-2); line-height: 1.75; }
+@media (max-width: 720px) {
+  .flow-row { grid-template-columns: 1fr; }
+  .flow-step { padding: 14px 18px; }
+  .flow-body { padding: 18px; }
+  .flow-subs { grid-template-columns: 1fr; }
+}
+
+/* ---- 7. 料金 ---- */
+.price-table { max-width: 900px; margin: 0 auto; border-top: 1px solid var(--rule); background: var(--bg-card); }
+.price-row { display: grid; grid-template-columns: 280px 1fr; border-bottom: 1px solid var(--rule); border-left: 1px solid var(--rule); border-right: 1px solid var(--rule); }
+.price-row dt { background: var(--accent-soft); padding: 20px 24px; font-weight: 600; font-size: 15px; line-height: 1.6; }
+.price-row dt small { display: block; font-size: 12.5px; font-weight: 500; color: var(--ink-3); }
+.price-row dd { padding: 20px 24px; font-size: 15px; color: var(--ink-2); display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; }
+.price-row dd .yen { font-size: 26px; font-weight: 700; color: var(--accent); letter-spacing: -0.01em; }
+.price-row dd .yen.ink { color: var(--ink); }
+.price-row dd .tag { font-size: 11px; font-weight: 700; color: #fff; background: var(--accent); padding: 2px 8px; }
+.price-row dd .note { font-size: 13.5px; color: var(--ink-3); }
+.price-notes { max-width: 900px; margin: 18px auto 0; list-style: none; font-size: 13px; color: var(--ink-3); display: grid; gap: 4px; }
+@media (max-width: 720px) {
+  .price-row { grid-template-columns: 1fr; }
+  .price-row dt { padding: 12px 18px; }
+  .price-row dd { padding: 14px 18px; }
+}
+
+/* ---- 8. 事例 ---- */
+.cases-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.cases-grid.single { grid-template-columns: 1fr; max-width: 900px; margin: 0 auto; }
+.case { background: var(--bg-card); border: 1px solid var(--rule); display: flex; flex-direction: column; }
+.case-result { background: var(--accent); color: #fff; padding: 24px 28px; }
+.case-result .num { font-size: 26px; font-weight: 700; line-height: 1.35; }
+.case-result .sub { font-size: 13.5px; opacity: 0.9; margin-top: 4px; line-height: 1.6; }
+.case-body { padding: 24px 28px 26px; }
+.case-tag { font-size: 12.5px; color: var(--accent); font-weight: 600; margin-bottom: 6px; }
+.case-body h3 { font-size: 17.5px; font-weight: 600; line-height: 1.55; margin-bottom: 14px; }
+.case-rows { display: grid; gap: 10px; }
+.case-row { display: grid; grid-template-columns: 3em 1fr; gap: 12px; font-size: 14px; line-height: 1.85; }
+.case-row .k { color: var(--ink-4); font-size: 13px; }
+.case-quote { margin-top: 16px; font-size: 14px; font-weight: 600; color: var(--accent); }
+@media (max-width: 880px) { .cases-grid { grid-template-columns: 1fr; } .case-body, .case-result { padding-left: 22px; padding-right: 22px; } }
+
+/* ---- 9. よくある質問 ---- */
+.faq { display: grid; gap: 10px; max-width: 900px; margin: 0 auto; }
+.faq details { background: var(--bg-card); border: 1px solid var(--rule); }
+.faq summary { cursor: pointer; list-style: none; padding: 18px 56px 18px 60px; font-weight: 600; position: relative; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::before { content: "Q."; position: absolute; left: 24px; color: var(--accent); font-weight: 700; }
+.faq summary::after { content: "+"; position: absolute; right: 24px; top: 50%; transform: translateY(-50%); font-size: 22px; font-weight: 300; color: var(--accent); }
+.faq details[open] summary::after { content: "−"; }
+.faq .answer { padding: 0 24px 20px 60px; color: var(--ink-2); font-size: 14.5px; }
+.faq .answer a { color: var(--accent); font-weight: 600; }
+
+/* ---- 10. 相談 ---- */
+.contact { background: var(--accent-deep); color: #fff; border-bottom: none; }
+.contact .sec-label { color: var(--accent-line); }
+.contact .sec-sub { color: rgba(255,255,255,0.82); }
+.contact-box { background: var(--bg-card); color: var(--ink); padding: 32px; max-width: 1000px; margin: 0 auto; }
+.contact-alt { margin-top: 24px; font-size: 14px; color: rgba(255,255,255,0.85); text-align: center; }
+.contact-alt a { color: #fff; }
+@media (max-width: 720px) { .contact-box { padding: 16px 10px; } }
+
+/* ---- 11. ほかのサービス ---- */
+.others { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; max-width: 1000px; margin: 0 auto; }
+.other { display: flex; flex-direction: column; background: var(--bg-card); border: 1px solid var(--rule); border-left: 4px solid var(--accent); padding: 26px 28px; text-decoration: none; color: var(--ink); transition: background 0.2s; }
+.other:hover { background: var(--accent-soft); }
+.other:hover .arrow { transform: translateX(4px); }
+.other-tag { font-size: 12.5px; font-weight: 600; color: var(--accent); }
+.other-name { font-size: 21px; font-weight: 700; margin: 2px 0 8px; }
+.other p { font-size: 14px; color: var(--ink-3); line-height: 1.85; flex: 1; }
+.other-more { margin-top: 14px; font-size: 13.5px; font-weight: 600; color: var(--accent); }
+@media (max-width: 720px) { .others { grid-template-columns: 1fr; } }
+
+/* ---- FOOTER ---- */
+footer { padding: 56px 0 40px; }
+.footer-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: end; border-top: 1px solid var(--rule); padding-top: 40px; }
+.footer-brand-name { font-size: 17px; font-weight: 600; margin-bottom: 4px; }
+.footer-brand-en { font-family: "IBM Plex Sans", sans-serif; font-size: 12px; color: var(--ink-3); margin-bottom: 18px; }
+.footer-info { font-size: 13px; color: var(--ink-3); line-height: 1.95; }
+.footer-info a { color: var(--ink-2); }
+.footer-meta { font-family: "IBM Plex Mono", monospace; font-size: 11px; color: var(--ink-4); line-height: 2; text-align: right; }
+@media (max-width: 720px) { .footer-grid { grid-template-columns: 1fr; gap: 28px; } .footer-meta { text-align: left; } }
+
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition-duration: 0.01ms !important; } }
